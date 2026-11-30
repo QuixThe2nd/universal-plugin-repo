@@ -4522,7 +4522,7 @@
     "description": "Enables logging in to Jellyfin using the Telegram Login Widget as SSO provider. Allows for simple Group management. Having a Telegram Username is mandatory. A Telegram Bot is required to validate the Telegram login credentials. A valid, public domain SSL certificate is required for the Login Widget to work. This plug-in is free, open-source software. 'Production'-usage is NOT recommended. I do not accept any responsibility for errors. Repo: https://github.com/hexxone/TeleJelly",
     "owner": "hexxone",
     "category": "Authentication",
-    "imageUrl": "https://raw.githubusercontent.com/0belous/universal-plugin-repo/refs/heads/main/images/TeleJelly.jpg",
+    "imageUrl": "https://github.com/hexxone/TeleJelly/blob/main/TeleJelly/thumb.jpg?raw=true",
     "versions": [
       {
         "targetAbi": "10.9.0.0",
@@ -4783,7 +4783,7 @@
     "description": "Add the abiliy to replace the Jellyfin logo\n\nhttps://github.com/ImLacy/Jellyfin-CustomLogo",
     "owner": "Lacy",
     "category": "General",
-    "imageUrl": "https://raw.githubusercontent.com/0belous/universal-plugin-repo/refs/heads/main/images/CustomLogo.png",
+    "imageUrl": "https://github.com/ImLacy/Jellyfin-CustomLogo/blob/main/logo.png?raw=true",
     "versions": [
       {
         "version": "1.0.0.4",
@@ -14822,6 +14822,14 @@
     "owner": "Viperinius",
     "category": "Metadata",
     "versions": [
+      {
+        "version": "1.18.2.0",
+        "changelog": "# Changelog\n\n## [1.18.2.0] - 2026-11-30\n\n### Fixed\n\n- Fix creation of duplicate playlists if the Spotify name has any surrounding whitespace (see #76)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Viperinius/jellyfin-plugin-spotify-import/releases/download/1.18.2.0/spotify-import_1.18.2.0.zip",
+        "checksum": "7b761f771a86d1406211155a8cad74bc",
+        "timestamp": "2026-11-30T16:11:32Z"
+      },
       {
         "version": "1.18.1.0",
         "changelog": "# Changelog\n\n## [1.18.1.0] - 2026-11-14\n\n### Fixed\n\n- Fix artist search if name starts with or consists entirely of special characters (see #92)\n- Fix album artist comparison (was not actually checking Jellyfin album artists, but the artists field) (see #94)",
