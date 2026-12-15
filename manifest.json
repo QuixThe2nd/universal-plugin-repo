@@ -22022,6 +22022,14 @@
     "imageUrl": "https://raw.githubusercontent.com/0belous/universal-plugin-repo/refs/heads/main/images/ListenBrainz.svg",
     "versions": [
       {
+        "version": "6.6.3.2",
+        "changelog": "This version contains the following changes:\n  - Fix fallback matching during playlist sync\n",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://repo.xkrivo.net/jellyfin/listenbrainz/listenbrainz_6.6.3.2.zip",
+        "checksum": "c9f40d9ebbf4cf23af83961368ebefba",
+        "timestamp": "2026-12-14T10:53:29Z"
+      },
+      {
         "version": "6.6.2.1",
         "changelog": "This version contains the following changes:\n  - Migration system for plugin configuration file\n  - Re-matching playlists after a set time\n  - Improvements to playlist sync mechanism\n  - Other under-the-hood fixes\n",
         "targetAbi": "10.11.0.0",
